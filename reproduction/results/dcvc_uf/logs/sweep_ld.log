@@ -1,0 +1,73 @@
+[dcvc-uf] ld TestSeq1.yuv, TestSeq2.yuv, TestSeq3.yuv qp [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+testing 22 rates, using qp: 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63
+  0%|          | 0/66 [00:00<?, ?it/s]  2%|▏         | 1/66 [00:20<22:07, 20.43s/it]  3%|▎         | 2/66 [00:32<16:48, 15.76s/it]  5%|▍         | 3/66 [00:45<15:06, 14.38s/it]  6%|▌         | 4/66 [00:58<14:11, 13.74s/it]  8%|▊         | 5/66 [01:12<13:55, 13.69s/it]  9%|▉         | 6/66 [01:25<13:32, 13.54s/it] 11%|█         | 7/66 [01:38<13:07, 13.34s/it] 12%|█▏        | 8/66 [01:50<12:42, 13.14s/it] 14%|█▎        | 9/66 [02:03<12:16, 12.93s/it] 15%|█▌        | 10/66 [02:15<11:54, 12.76s/it] 17%|█▋        | 11/66 [02:28<11:38, 12.71s/it] 18%|█▊        | 12/66 [02:41<11:27, 12.72s/it] 20%|█▉        | 13/66 [02:54<11:18, 12.79s/it] 21%|██        | 14/66 [03:07<11:19, 13.07s/it] 23%|██▎       | 15/66 [03:21<11:18, 13.31s/it] 24%|██▍       | 16/66 [03:35<11:09, 13.40s/it] 26%|██▌       | 17/66 [03:48<11:00, 13.48s/it] 27%|██▋       | 18/66 [04:02<10:51, 13.57s/it] 29%|██▉       | 19/66 [04:15<10:29, 13.39s/it] 30%|███       | 20/66 [04:28<10:07, 13.20s/it] 32%|███▏      | 21/66 [04:41<09:48, 13.09s/it] 33%|███▎      | 22/66 [04:54<09:32, 13.02s/it] 35%|███▍      | 23/66 [05:06<09:15, 12.92s/it] 36%|███▋      | 24/66 [05:19<09:00, 12.86s/it] 38%|███▊      | 25/66 [05:32<08:43, 12.76s/it] 39%|███▉      | 26/66 [05:44<08:28, 12.71s/it] 41%|████      | 27/66 [05:57<08:16, 12.74s/it] 42%|████▏     | 28/66 [06:10<08:08, 12.85s/it] 44%|████▍     | 29/66 [06:22<07:50, 12.71s/it] 45%|████▌     | 30/66 [06:35<07:33, 12.60s/it] 47%|████▋     | 31/66 [06:47<07:20, 12.58s/it] 48%|████▊     | 32/66 [07:00<07:10, 12.67s/it] 50%|█████     | 33/66 [07:13<06:59, 12.72s/it] 52%|█████▏    | 34/66 [07:26<06:48, 12.77s/it] 53%|█████▎    | 35/66 [07:39<06:34, 12.73s/it] 55%|█████▍    | 36/66 [07:52<06:25, 12.84s/it] 56%|█████▌    | 37/66 [08:05<06:13, 12.89s/it] 58%|█████▊    | 38/66 [08:18<06:00, 12.88s/it] 59%|█████▉    | 39/66 [08:31<05:49, 12.94s/it] 61%|██████    | 40/66 [08:44<05:36, 12.95s/it] 62%|██████▏   | 41/66 [08:57<05:23, 12.95s/it] 64%|██████▎   | 42/66 [09:10<05:11, 12.99s/it] 65%|██████▌   | 43/66 [09:23<04:59, 13.04s/it] 67%|██████▋   | 44/66 [09:36<04:46, 13.01s/it] 68%|██████▊   | 45/66 [09:48<04:30, 12.90s/it] 70%|██████▉   | 46/66 [10:01<04:16, 12.84s/it] 71%|███████   | 47/66 [10:14<04:03, 12.79s/it] 73%|███████▎  | 48/66 [10:26<03:49, 12.74s/it] 74%|███████▍  | 49/66 [10:39<03:38, 12.82s/it] 76%|███████▌  | 50/66 [10:53<03:28, 13.06s/it] 77%|███████▋  | 51/66 [11:07<03:18, 13.25s/it] 79%|███████▉  | 52/66 [11:20<03:06, 13.35s/it] 80%|████████  | 53/66 [11:34<02:55, 13.52s/it] 82%|████████▏ | 54/66 [11:48<02:42, 13.57s/it] 83%|████████▎ | 55/66 [12:01<02:29, 13.59s/it] 85%|████████▍ | 56/66 [12:15<02:16, 13.68s/it] 86%|████████▋ | 57/66 [12:29<02:03, 13.78s/it] 88%|████████▊ | 58/66 [12:43<01:49, 13.74s/it] 89%|████████▉ | 59/66 [12:57<01:36, 13.75s/it] 91%|█████████ | 60/66 [13:11<01:22, 13.79s/it] 92%|█████████▏| 61/66 [13:24<01:08, 13.78s/it] 94%|█████████▍| 62/66 [13:38<00:55, 13.79s/it] 95%|█████████▌| 63/66 [13:52<00:41, 13.77s/it] 97%|█████████▋| 64/66 [14:06<00:27, 13.72s/it] 98%|█████████▊| 65/66 [14:19<00:13, 13.73s/it]100%|██████████| 66/66 [14:33<00:00, 13.69s/it]100%|██████████| 66/66 [14:33<00:00, 13.23s/it]
+Test finished
+Tested 7920 frames from 3 sequences
+Total elapsed time: 14.6 min
+created folder: /train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/project/results/dcvc_uf/sweep/bitstreams/ld/TA_TestSeq
+encoding/decoding 116 * 1 frames, average encoding time 2.920 ms, average decoding time 2.806 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.918 ms, average decoding time 2.806 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.915 ms, average decoding time 2.913 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.982 ms, average decoding time 2.940 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.110 ms, average decoding time 3.005 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.096 ms, average decoding time 3.088 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.070 ms, average decoding time 3.037 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.046 ms, average decoding time 2.984 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.919 ms, average decoding time 3.043 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.021 ms, average decoding time 3.023 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.037 ms, average decoding time 2.958 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.990 ms, average decoding time 3.054 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.935 ms, average decoding time 3.083 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.946 ms, average decoding time 3.183 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.051 ms, average decoding time 3.255 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.114 ms, average decoding time 3.412 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.218 ms, average decoding time 3.505 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.149 ms, average decoding time 3.381 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.174 ms, average decoding time 3.375 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.142 ms, average decoding time 3.631 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.149 ms, average decoding time 3.697 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.305 ms, average decoding time 3.782 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.978 ms, average decoding time 3.022 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.090 ms, average decoding time 3.088 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.231 ms, average decoding time 3.140 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.216 ms, average decoding time 3.159 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.268 ms, average decoding time 3.121 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.302 ms, average decoding time 3.190 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.267 ms, average decoding time 3.207 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.055 ms, average decoding time 3.134 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.012 ms, average decoding time 3.155 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.161 ms, average decoding time 3.372 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.041 ms, average decoding time 3.310 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.927 ms, average decoding time 3.224 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.925 ms, average decoding time 3.277 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.945 ms, average decoding time 3.724 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.164 ms, average decoding time 3.788 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.053 ms, average decoding time 3.782 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.097 ms, average decoding time 3.968 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.323 ms, average decoding time 4.466 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.486 ms, average decoding time 4.483 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.695 ms, average decoding time 4.943 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.914 ms, average decoding time 4.533 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.947 ms, average decoding time 5.009 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.911 ms, average decoding time 2.802 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.913 ms, average decoding time 2.801 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.911 ms, average decoding time 2.802 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.911 ms, average decoding time 2.999 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.911 ms, average decoding time 2.974 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.922 ms, average decoding time 2.929 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.934 ms, average decoding time 2.942 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.919 ms, average decoding time 2.891 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.945 ms, average decoding time 2.929 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.917 ms, average decoding time 3.000 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.919 ms, average decoding time 2.992 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.917 ms, average decoding time 3.042 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.932 ms, average decoding time 2.963 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.231 ms, average decoding time 2.970 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.927 ms, average decoding time 2.993 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.027 ms, average decoding time 2.916 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.042 ms, average decoding time 2.933 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.994 ms, average decoding time 2.981 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.938 ms, average decoding time 3.013 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.969 ms, average decoding time 2.938 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.008 ms, average decoding time 3.010 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.990 ms, average decoding time 3.155 ms.

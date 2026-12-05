@@ -1,0 +1,15 @@
+{
+  "root_path": "./sequences",
+  "test_classes": {
+    "TA_TestSeq": {
+      "test": 1,
+      "base_path": "",
+      "src_type": "yuv420",
+      "sequences": {
+        "TestSeq1.yuv": {"width": 1280, "height": 720, "frames": 120, "intra_period": -1},
+        "TestSeq2.yuv": {"width": 1280, "height": 720, "frames": 120, "intra_period": -1},
+        "TestSeq3.yuv": {"width": 1280, "height": 720, "frames": 120, "intra_period": -1}
+      }
+    }
+  }
+}

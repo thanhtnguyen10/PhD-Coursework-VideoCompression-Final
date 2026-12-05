@@ -1,0 +1,13 @@
+<section id="architecture" class="alt">
+<div class="head"><p class="eyebrow">PART I · PROPOSED METHOD</p><h2>DCVC-UF architecture</h2></div>
+<div class="figbox"><img src="/_blob/fc26b819162a6ce72ab8527a19b119e3" alt="Figure 3 of the paper: framework overview of DCVC-UF with patchify, chunk encoder, streamlined entropy model, chunk decoder, frame-specific decoders, cross-chunk context generation and module-bank rate adjustment" style="width:1260px; height:435px; object-fit:contain"></div>
+<div class="notes4">
+<p class="note"><b>Chunk encoder:</b> patchify ↓8, then depth-wise conv (DC) blocks map all N frames to one latent, conditioned on the context C.</p>
+<p class="note"><b>Chunk decoder:</b> rebuilds a rich feature F; frame-specific decoders output the N frames in parallel.</p>
+<p class="note"><b>Cross-chunk context:</b> F and a hidden state H form the context C of the next chunk.</p>
+<p class="note"><b>Rate adjustment:</b> a learnable bank maps qp to scaling vectors, giving 64 rates in one model.</p>
+</div>
+<p class="foot">DCVC-UF · Part I · Figure 3 of the paper</p>
+<p class="pg"></p>
+<aside>About 40 seconds. The chunk is patchified by eight and encoded by depth-wise convolution blocks, conditioned on the temporal context C, into one latent. It is entropy coded with the streamlined entropy model. The chunk decoder rebuilds a feature F; frame-specific decoders turn it into the N frames in parallel, and F with a recurrent hidden state becomes the context of the next chunk. Rate control: the quantisation parameter selects learned scaling vectors from a bank, so one model covers 64 quality levels.</aside>
+</section>

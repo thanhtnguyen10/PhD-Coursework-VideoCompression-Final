@@ -1,0 +1,31 @@
+<section id="setup">
+<div class="head"><p class="eyebrow">PART II · EXPERIMENTAL SETUP</p><h2>Same data, same anchors, official DCVC-UF</h2></div>
+<div class="cards">
+<div class="card"><h3>Test sequences</h3>
+<table class="tbl">
+<tr><th>Sequence</th><th>Content</th><th>fps</th></tr>
+<tr><td>TestSeq1</td><td>Mobcal: complex texture</td><td>50</td></tr>
+<tr><td>TestSeq2</td><td>ParkRun: fast motion</td><td>50</td></tr>
+<tr><td>TestSeq3</td><td>FourPeople: video call</td><td>60</td></tr>
+</table>
+<p class="meta">120 frames · 1280×720 · YUV 4:2:0 · 8-bit</p></div>
+<div class="card"><h3>Anchors: HEVC, VVC</h3>
+<ul class="bul sm">
+<li>HM-18.0 and VTM-24.0, official tags, Release builds</li>
+<li>Low-Delay B, official cfg unmodified: GOP 8, IntraPeriod −1, 10-bit internal</li>
+<li>QP 22, 27, 32: TA data; QP 37: our encodes</li>
+<li>Check: our 6 re-encodes at QP 32 equal the TA data exactly</li>
+</ul></div>
+<div class="card hot"><h3>DCVC-UF</h3>
+<ul class="bul sm">
+<li>Official code (commit cbdae87) and checkpoints, unmodified</li>
+<li>LD (N = 1): the fair low-delay comparison; HT-S, HT-L (N = 8) for reference</li>
+<li>Intra period −1; real bit-streams written and decoded on an RTX 3090</li>
+<li>4 rate points per sequence from a qp sweep, covering the anchors’ PSNR range as far as possible</li>
+</ul></div>
+</div>
+<p class="goal">kbps = bits × fps / frames / 1000 · Y-PSNR averaged over 120 frames · BD-rate with PCHIP (bjontegaard package)</p>
+<p class="foot">DCVC-UF · Part II · Experimental evaluation</p>
+<p class="pg"></p>
+<aside>About 30 seconds. We use the three TA sequences, 120 frames at 720p. Anchors: HM-18.0 and VTM-24.0 with the official Low-Delay B files, QP 22 to 32 from the TA and QP 37 from us. Our re-encodes of all six QP 32 points match the TA numbers to the last digit. DCVC-UF uses the official code and checkpoints; its low-delay model is the fair comparison.</aside>
+</section>

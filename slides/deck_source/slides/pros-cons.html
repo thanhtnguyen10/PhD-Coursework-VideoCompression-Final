@@ -1,0 +1,30 @@
+<section id="pros-cons" class="alt">
+<div class="head"><p class="eyebrow">PART I · ASSESSMENT</p><h2>Strengths, limitations and possible improvements</h2></div>
+<div class="cards">
+<div class="card"><h3>Strengths</h3>
+<ul class="bul sm">
+<li>Hundreds of fps at 1080p on consumer GPUs, and faster on every new GPU without re-engineering</li>
+<li>Simple motion-free design built from one block type</li>
+<li>Long-term context carried across chunks</li>
+<li>One model, 64 quality levels: fine rate adjustment and rate control</li>
+</ul></div>
+<div class="card"><h3>Limitations</h3>
+<ul class="bul sm">
+<li>HT models add up to 7 frames of delay: not for strict low-delay calls</li>
+<li>The low-delay model saves only 9.5% vs. VTM-LD (2.0% in RGB)</li>
+<li>Fixed chunk size, blind to scene cuts and motion changes</li>
+<li>Behind VTM hierarchical-B above about 40 dB</li>
+<li>Needs a GPU; cross-device decoding consistency is not discussed</li>
+</ul></div>
+<div class="card hot"><h3>Possible improvements</h3>
+<ul class="bul sm">
+<li>Content-adaptive chunk size (the authors’ own future work)</li>
+<li>Overlap entropy coding of one chunk with inference of the next</li>
+<li>A higher-capacity mode for high-quality operation</li>
+<li>Longer, more diverse training clips and perceptual objectives</li>
+</ul></div>
+</div>
+<p class="foot">DCVC-UF · Part I · Paper introduction</p>
+<p class="pg"></p>
+<aside>About 35 seconds. Strengths: by far the fastest neural codec, faster on every new GPU, simple, with long-term context and 64 quality levels in one model. Limitations: the HT models add delay, so they do not suit video calls; the low-delay model saves only about 10 percent; the chunk size is fixed; and VTM is still better at very high quality. It also needs a GPU. Improvements: adaptive chunk sizes, pipelining entropy coding with inference, and a larger model for high rates.</aside>
+</section>

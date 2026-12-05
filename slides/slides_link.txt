@@ -1,0 +1,11 @@
+Slides (online deck): https://claude.ai/artifact/MUPEvdWwZv9gvfEhLPNF3m
+
+The deck is private: share it with your teammates from the page's Share menu before they can open it.
+The speaker notes are inside the online deck and in speaker_notes.md (they are not in the PDF).
+
+PDF to upload: ../5_slides.pdf, made from this deck on 2026-12-05. If the slides change, rebuild it:
+- after editing the online deck: open the link, Share menu > Export, choose PDF (or PowerPoint if a
+  .pptx is required), and save it as ../5_slides.pdf
+- after editing the files in deck_source/: run this in this folder (needs /snap/bin/firefox and internet
+  access for the two fonts):
+      /usr/bin/python3 -I deck_to_pdf.py deck_source figures ../5_slides.pdf

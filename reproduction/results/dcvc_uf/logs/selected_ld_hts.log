@@ -1,0 +1,62 @@
+[dcvc-uf] ld TestSeq1.yuv qp [18, 30, 42, 63]
+testing 4 rates, using qp: 18, 30, 42, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:04, 21.42s/it] 50%|█████     | 2/4 [00:35<00:33, 16.81s/it] 75%|███████▌  | 3/4 [00:49<00:15, 15.57s/it]100%|██████████| 4/4 [01:03<00:00, 15.05s/it]100%|██████████| 4/4 [01:03<00:00, 15.84s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.1 min
+created folder: /train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/project/results/dcvc_uf/selected/bitstreams/ld/TA_TestSeq
+encoding/decoding 116 * 1 frames, average encoding time 3.045 ms, average decoding time 2.894 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.110 ms, average decoding time 3.005 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.108 ms, average decoding time 3.300 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.263 ms, average decoding time 3.697 ms.
+[dcvc-uf] ld TestSeq2.yuv qp [27, 36, 48, 63]
+testing 4 rates, using qp: 27, 36, 48, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:05, 21.96s/it] 50%|█████     | 2/4 [00:36<00:34, 17.34s/it] 75%|███████▌  | 3/4 [00:50<00:15, 15.97s/it]100%|██████████| 4/4 [01:04<00:00, 15.35s/it]100%|██████████| 4/4 [01:04<00:00, 16.20s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.1 min
+encoding/decoding 116 * 1 frames, average encoding time 3.062 ms, average decoding time 3.188 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.038 ms, average decoding time 3.589 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.303 ms, average decoding time 4.017 ms.
+encoding/decoding 116 * 1 frames, average encoding time 4.034 ms, average decoding time 4.720 ms.
+[dcvc-uf] ld TestSeq3.yuv qp [12, 24, 39, 63]
+testing 4 rates, using qp: 12, 24, 39, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:03, 21.10s/it] 50%|█████     | 2/4 [00:34<00:33, 16.73s/it] 75%|███████▌  | 3/4 [00:48<00:15, 15.41s/it]100%|██████████| 4/4 [01:02<00:00, 14.76s/it]100%|██████████| 4/4 [01:02<00:00, 15.59s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.0 min
+encoding/decoding 116 * 1 frames, average encoding time 2.926 ms, average decoding time 2.923 ms.
+encoding/decoding 116 * 1 frames, average encoding time 2.949 ms, average decoding time 2.876 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.194 ms, average decoding time 2.972 ms.
+encoding/decoding 116 * 1 frames, average encoding time 3.215 ms, average decoding time 3.329 ms.
+[dcvc-uf] hts TestSeq1.yuv qp [24, 33, 45, 63]
+testing 4 rates, using qp: 24, 33, 45, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:03, 21.29s/it] 50%|█████     | 2/4 [00:33<00:31, 15.83s/it] 75%|███████▌  | 3/4 [00:45<00:14, 14.22s/it]100%|██████████| 4/4 [00:57<00:00, 13.37s/it]100%|██████████| 4/4 [00:57<00:00, 14.42s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.0 min
+created folder: /train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/project/results/dcvc_uf/selected/bitstreams/hts/TA_TestSeq
+encoding/decoding 12 * 8 frames, average encoding time 12.209 ms, average decoding time 17.080 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.211 ms, average decoding time 17.073 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.210 ms, average decoding time 17.686 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.218 ms, average decoding time 19.589 ms.
+[dcvc-uf] hts TestSeq2.yuv qp [39, 45, 51, 63]
+testing 4 rates, using qp: 39, 45, 51, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:04, 21.51s/it] 50%|█████     | 2/4 [00:33<00:31, 15.96s/it] 75%|███████▌  | 3/4 [00:45<00:14, 14.21s/it]100%|██████████| 4/4 [00:57<00:00, 13.38s/it]100%|██████████| 4/4 [00:57<00:00, 14.46s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.0 min
+encoding/decoding 12 * 8 frames, average encoding time 12.212 ms, average decoding time 18.037 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.213 ms, average decoding time 19.274 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.213 ms, average decoding time 19.768 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.218 ms, average decoding time 22.547 ms.
+[dcvc-uf] hts TestSeq3.yuv qp [12, 24, 39, 63]
+testing 4 rates, using qp: 12, 24, 39, 63
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:21<01:03, 21.19s/it] 50%|█████     | 2/4 [00:33<00:31, 15.81s/it] 75%|███████▌  | 3/4 [00:45<00:14, 14.09s/it]100%|██████████| 4/4 [00:57<00:00, 13.26s/it]100%|██████████| 4/4 [00:57<00:00, 14.32s/it]
+Test finished
+Tested 480 frames from 1 sequences
+Total elapsed time: 1.0 min
+encoding/decoding 12 * 8 frames, average encoding time 12.208 ms, average decoding time 17.065 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.209 ms, average decoding time 17.066 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.207 ms, average decoding time 17.074 ms.
+encoding/decoding 12 * 8 frames, average encoding time 12.212 ms, average decoding time 17.100 ms.

@@ -1,0 +1,30 @@
+<section id="repro" class="alt" style="padding:128px">
+<div class="head"><p class="eyebrow">PART III · REPRODUCIBILITY (NOT PRESENTED)</p><h2>Anchor validation and software versions</h2></div>
+<div style="display:flex; gap:48px; align-items:flex-start">
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<h3>Our QP 32 re-encodes vs. TA data</h3>
+<table class="tbl">
+<tr><th>Encode</th><th>TA kbps</th><th>Our kbps</th><th>TA Y-PSNR</th><th>Our Y-PSNR</th></tr>
+<tr><td>Seq1 HEVC</td><td>553.3133</td><td>553.3133</td><td>32.7632</td><td>32.7632</td></tr>
+<tr><td>Seq1 VVC</td><td>443.4633</td><td>443.4633</td><td>33.3904</td><td>33.3904</td></tr>
+<tr><td>Seq2 HEVC</td><td>6340.1400</td><td>6340.1400</td><td>28.5799</td><td>28.5799</td></tr>
+<tr><td>Seq2 VVC</td><td>5659.9000</td><td>5659.9000</td><td>28.8200</td><td>28.8200</td></tr>
+<tr><td>Seq3 HEVC</td><td>410.6360</td><td>410.6360</td><td>37.6367</td><td>37.6367</td></tr>
+<tr><td>Seq3 VVC</td><td>345.1560</td><td>345.1560</td><td>38.3378</td><td>38.3378</td></tr>
+</table>
+<p class="small">All 6 re-encodes are identical to the TA data, so our QP 37 points come from the same encoders and settings.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<h3>Software</h3>
+<ul class="bul sm">
+<li>DCVC-UF: github.com/microsoft/DCVC, commit cbdae87 (23 Aug 2026), official checkpoints</li>
+<li>PyTorch 2.9.1 (CUDA 13.0 runtime), CUTLASS v4.4.1, Python 3.12, RTX 3090</li>
+<li>HM-18.0 (fb4486d) and VTM-24.0 (ca331de), CMake Release, g++ 13.4</li>
+<li>BD-rate: bjontegaard 1.3.0, PCHIP; cross-checked with SciPy PCHIP</li>
+<li>A fresh install with our setup script reproduces all 12 LD points with byte-identical bit-streams</li>
+<li>Scripts, configs and raw results: in our group zip, with a step-by-step README</li>
+</ul>
+</div>
+</div>
+<aside>Not presented orally. Left: to check that our encoders and configuration are identical to the TA’s, we re-encoded every sequence at QP 32 and compared the bitrate and Y-PSNR with the TA reference data. Right: versions of all software used. The README in our group zip gives the commands to rebuild the encoders, set up DCVC-UF and regenerate every number and figure.</aside>
+</section>

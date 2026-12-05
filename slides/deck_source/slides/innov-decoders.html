@@ -1,0 +1,17 @@
+<section id="innov-decoders">
+<div class="head"><p class="eyebrow">PART I · CONTRIBUTIONS 1–2</p><h2>Frame-specific decoders and long-term learning</h2></div>
+<div class="cards">
+<div class="card"><h3>Frame-specific decoders</h3>
+<p class="txt">One shared decoder would have to rebuild every position in the chunk. DCVC-UF gives each of the N positions its own small decoder, like experts in a mixture of experts, and runs them in parallel.</p>
+<p class="stat">−10.1% → −25.3%</p>
+<p class="meta">BD-rate vs. VTM-17.0 LD without → with frame-specific decoders; decoding 349 → 343 fps</p></div>
+<div class="card"><h3>Long-term correlation learning</h3>
+<p class="txt">One compact latent per chunk keeps training memory low: clips of up to 1,024 frames at 512×512 fit in 24 GB. Fine-tuning on 128-frame clips teaches the context long-range patterns.</p>
+<p class="stat">−23.4% → −31.6%</p>
+<p class="meta">BD-rate after fine-tuning on 128-frame videos, at the same 453 fps decoding</p></div>
+</div>
+<p class="small">Ablation (paper Table 2): DCVC-RT −21.0%, 105 fps → chunk coding −10.1%, 349 fps → + frame-specific decoders −25.3%, 343 fps → + streamlined entropy model −23.4%, 453 fps → + 128-frame training −31.6%, 453 fps (= HT-S).</p>
+<p class="foot">DCVC-UF · Part I · Paper introduction</p>
+<p class="pg"></p>
+<aside>About 35 seconds. Chunk coding alone is fast but loses compression, from minus 21 to minus 10 percent, because one decoder must rebuild every position in the chunk. Contribution one: each position gets its own small decoder, like experts in a mixture of experts, which brings the saving to minus 25 percent at the same speed. Contribution two: one latent per chunk keeps memory low, so the authors fine-tune on 128-frame clips, improving the saving to minus 32 percent.</aside>
+</section>

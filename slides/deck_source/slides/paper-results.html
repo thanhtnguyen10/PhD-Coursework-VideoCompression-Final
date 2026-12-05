@@ -1,0 +1,20 @@
+<section id="paper-results">
+<div class="head"><p class="eyebrow">PART I · REPORTED RESULTS</p><h2>Paper results: up to −42% vs. VTM at hundreds of fps</h2></div>
+<table class="tbl">
+<tr><th style="width:34%">Codec (1080p, YUV420, RTX 4090)</th><th>BD-rate vs. VTM-17.0 LD</th><th>Encode fps</th><th>Decode fps</th><th>MACs / frame</th><th>Params</th></tr>
+<tr class="band"><td>VTM-17.0, hierarchical-B</td><td>−33.8%</td><td>0.01</td><td>23.1</td><td>–</td><td>–</td></tr>
+<tr><td>DCVC-FM</td><td>−21.3%</td><td>3.7</td><td>4.4</td><td>2642 G</td><td>18.3 M</td></tr>
+<tr><td>DCVC-RT</td><td>−21.0%</td><td>118.8</td><td>105.3</td><td>385 G</td><td>20.7 M</td></tr>
+<tr class="hi"><td>DCVC-UF (LD), 1-frame chunks</td><td>−9.5%</td><td>313.6</td><td>353.8</td><td>170 G</td><td>9.7 M</td></tr>
+<tr class="hi"><td>DCVC-UF (HT-S), 8-frame chunks</td><td>−31.6%</td><td>655.9</td><td>453.3</td><td>211 G</td><td>81.2 M</td></tr>
+<tr class="hi"><td>DCVC-UF (HT-L), 8-frame chunks</td><td>−42.2%</td><td>371.1</td><td>273.6</td><td>343 G</td><td>120.5 M</td></tr>
+</table>
+<div class="cards">
+<div class="card"><p class="stat" style="font-size:40px">−42.2%</p><p class="meta">HT-L beats VTM hierarchical-B (−33.8% with GOP 32, −23.7% with GOP 8) at only 7 frames of delay</p></div>
+<div class="card"><p class="stat" style="font-size:40px">1415 fps</p><p class="meta">HT-S encoding at 1080p on a B200 GPU: speed grows with each GPU generation</p></div>
+<div class="card"><p class="stat" style="font-size:40px">3× faster</p><p class="meta">LD decoding vs. DCVC-RT (354 vs. 105 fps), but a smaller saving (−9.5% vs. −21.0%)</p></div>
+</div>
+<p class="foot">DCVC-UF · Part I · Tables 1 and 3 of the paper (intra period −1, all frames)</p>
+<p class="pg"></p>
+<aside>About 25 seconds. Against VTM low-delay, the large HT-L model saves 42 percent, more than VTM’s own hierarchical-B, at only seven frames of delay. HT-S encodes 656 frames per second on an RTX 4090. The low-delay model decodes three times faster than DCVC-RT but saves only 9.5 percent. It is the fair match for our Low-Delay B anchors.</aside>
+</section>

@@ -1,0 +1,21 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-12-04T09:25:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "DCVC-UF: Ultra-Fast Neural Video Compression — Final Project",
+  "cover": "cover",
+  "order": ["cover", "motivation", "family", "paradigm", "architecture", "innov-decoders", "innov-entropy", "paper-results", "pros-cons", "setup", "config", "rd-seq1", "rd-seq2", "rd-seq3", "bd-summary", "observations", "conclusion", "data-seq1", "data-seq2", "data-seq3", "repro", "references"],
+  "sections": {
+    "s0": {"description": "Title and team.", "start": "cover"},
+    "s1": {"description": "Part I: paper introduction — motivation, method, key innovations, reported results, strengths and limitations.", "start": "motivation"},
+    "s2": {"description": "Part II: experimental setup, RD curves and BD-rate of DCVC-UF versus HEVC and VVC on the three test sequences, observations.", "start": "setup"},
+    "s3": {"description": "Part III: raw experimental data and reproducibility details (not presented orally).", "start": "data-seq1"}
+  },
+  "faces": {
+    "space-grotesk": {"family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"},
+    "inter": {"family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"},
+    "jetbrains-mono": {"family": "JetBrains Mono", "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"}
+  },
+  "designSystems": []
+}

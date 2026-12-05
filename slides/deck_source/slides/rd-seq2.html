@@ -1,0 +1,22 @@
+<section id="rd-seq2" class="alt">
+<div class="head"><p class="eyebrow">PART II · RESULTS · TESTSEQ2 (PARKRUN, FAST MOTION)</p><h2>TestSeq2: DCVC-UF hits a quality ceiling</h2></div>
+<div class="split">
+<div class="figbox" style="width:980px"><img src="/_blob/d4ecef7dac5b95b31be12cd5ecf7de97" alt="RD curves for TestSeq2 ParkRun: HEVC and VVC reach 37 dB at 40 Mbps; DCVC-UF LD stops at 30.9 dB and the HT models at 27.2 dB." style="width:940px; height:598px; object-fit:contain"></div>
+<div class="col">
+<h3>BD-rate (Y-PSNR, PCHIP)</h3>
+<table class="tbl">
+<tr><th>DCVC-UF model</th><th>vs. HEVC</th><th>vs. VVC</th></tr>
+<tr class="hi"><td>LD, low delay</td><td>+11.1%</td><td>+34.5%</td></tr>
+<tr><td>HT-S, 8-frame chunks</td><td>+55.0%*</td><td>+93.8%*</td></tr>
+<tr><td>HT-L, 8-frame chunks</td><td>+32.6%*</td><td>+65.8%*</td></tr>
+</table>
+<p class="small">LD: 25.7–30.9 dB, 44–47% of the anchors’ range. *HT models only reach 27.2 dB: 10–13% overlap, indicative only. VVC vs. HEVC: −15.9%.</p>
+<ul class="bul sm">
+<li>Even at its best quality (qp 63), DCVC-UF stays below the anchors’ QP 27 point</li>
+</ul>
+</div>
+</div>
+<p class="foot">DCVC-UF · Part II · Positive BD-rate = more bits than the anchor</p>
+<p class="pg"></p>
+<aside>About 25 seconds. TestSeq2, ParkRun: fast motion over trees. At low rates the low-delay model is close to HEVC, but its curve flattens and stops at 30.9 dB, below the anchors’ QP 27 point. Over the shared range it needs 11 percent more bits than HEVC and 34 percent more than VVC. The HT models stop at 27 dB, so their numbers are only indicative.</aside>
+</section>

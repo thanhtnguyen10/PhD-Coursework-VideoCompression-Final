@@ -1,0 +1,12 @@
+<section id="observations">
+<div class="head"><p class="eyebrow">PART II · DISCUSSION</p><h2>Experimental observations</h2></div>
+<div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:28px">
+<div class="card"><h3>Content decides the winner</h3><p class="txt">−46% vs. VVC on the video call, but +226% to +367% on Mobcal. Explicit motion compensation predicts fine, smoothly moving texture almost for free: HM/VTM spend 60–70% of their bits on the intra frame there.</p></div>
+<div class="card"><h3>A ceiling in inter coding</h3><p class="txt">At qp 63 the intra frame reaches 37–38 dB, but inter frames stay at 35.5 dB (Mobcal) and 31 dB (ParkRun). Skip threshold 0 or reset interval 32 move PSNR by 0.1 dB at most.</p></div>
+<div class="card"><h3>Chunks create key frames</h3><p class="txt">In the HT models the last frame of each chunk is up to 7 dB better than the middle frames on ParkRun: a chunk behaves like a hierarchical-B GOP, and fast motion inside it hurts.</p></div>
+<div class="card hot"><h3>Delay is not a free gain</h3><p class="txt">Paper: HT beats LD on average. Ours: true on FourPeople, but on Mobcal and ParkRun the 8-frame chunks lose to the low-delay model and reach even lower quality.</p></div>
+</div>
+<p class="foot">DCVC-UF · Part II · Experimental evaluation</p>
+<p class="pg"></p>
+<aside>About 50 seconds. Four observations. One: content decides the winner. Mobcal’s fine texture moves smoothly, which motion compensation predicts almost for free: HEVC and VVC spend 60 to 70 percent of their bits on the intra frame. Two: the ceiling is in inter coding. DCVC-UF’s intra frame reaches 37 to 38 dB, its inter frames only 35.5 and 31; changing the test settings moves this by 0.1 dB at most. Three: inside a chunk, the last frame is up to 7 dB better than the middle ones, like a key frame. Four: the extra delay of the HT models does not help on hard content.</aside>
+</section>

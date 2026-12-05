@@ -1,0 +1,21 @@
+<section id="bd-summary" class="alt">
+<div class="head"><p class="eyebrow">PART II · SUMMARY</p><h2>BD-rate summary and coding speed</h2></div>
+<table class="tbl">
+<tr><th style="width:30%">BD-rate, Y-PSNR (PCHIP)</th><th>TestSeq1 Mobcal</th><th>TestSeq2 ParkRun</th><th>TestSeq3 FourPeople</th><th>Average</th></tr>
+<tr class="band"><td>VVC vs. HEVC</td><td>−37.3%</td><td>−15.9%</td><td>−28.6%</td><td>−27.2%</td></tr>
+<tr class="hi"><td>DCVC-UF (LD) vs. HEVC</td><td>+129.2%</td><td>+11.1%</td><td>−34.1%</td><td>+35.4%</td></tr>
+<tr class="hi"><td>DCVC-UF (LD) vs. VVC</td><td>+272.4%</td><td>+34.5%</td><td>−5.9%</td><td>+100.3%</td></tr>
+<tr><td>DCVC-UF (HT-S) vs. HEVC</td><td>+187.8%</td><td>+55.0%*</td><td>−58.4%</td><td>+61.5%</td></tr>
+<tr><td>DCVC-UF (HT-S) vs. VVC</td><td>+366.7%</td><td>+93.8%*</td><td>−41.2%</td><td>+139.8%</td></tr>
+<tr><td>DCVC-UF (HT-L) vs. HEVC</td><td>+100.8%</td><td>+32.6%*</td><td>−61.7%</td><td>+23.9%</td></tr>
+<tr><td>DCVC-UF (HT-L) vs. VVC</td><td>+225.6%</td><td>+65.8%*</td><td>−45.9%</td><td>+81.8%</td></tr>
+</table>
+<div class="cards">
+<div class="card"><p class="stat" style="font-size:40px; color:var(--hevc)">13–19 s / frame</p><p class="meta">HM-18.0 encoding, QP 37, one CPU thread</p></div>
+<div class="card"><p class="stat" style="font-size:40px; color:var(--vvc)">23–94 s / frame</p><p class="meta">VTM-24.0 encoding, QP 37, one CPU thread</p></div>
+<div class="card hot"><p class="stat" style="font-size:40px">≈ 320 / 655 fps</p><p class="meta">DCVC-UF LD / HT-S encoding at 720p, RTX 3090, real bit-streams</p></div>
+</div>
+<p class="foot">*HT on ParkRun: only 10–13% PSNR overlap with the anchors · The average is dominated by Mobcal</p>
+<p class="pg"></p>
+<aside>About 30 seconds. Across the three sequences VVC saves 27 percent over HEVC, as expected. DCVC-UF swings from minus 62 to plus 367 percent depending on content, so the average hides the real story. Speed is a different league: our CPU encoders needed 13 to 94 seconds per frame, while DCVC-UF encodes 720p at about 320 frames per second on our RTX 3090: a GPU against one CPU thread, but four orders of magnitude.</aside>
+</section>

@@ -1,0 +1,61 @@
+sequence,method,qp,bitrate_kbps,y_psnr_db,u_psnr_db,v_psnr_db,yuv_psnr_db,bpp,source,encode_time
+TestSeq1,HEVC (HM-18.0 LDB),22,8277.9933,37.7583,nan,nan,nan,0.179644,TA reference,
+TestSeq1,HEVC (HM-18.0 LDB),27,1398.0200,35.3244,nan,nan,nan,0.030339,TA reference,
+TestSeq1,HEVC (HM-18.0 LDB),32,553.3133,32.7632,nan,nan,nan,0.012008,TA reference,
+TestSeq1,HEVC (HM-18.0 LDB),37,275.6400,29.9359,34.6552,38.0266,31.1840,0.005982,ours,"1706 s (CPU, 1 thread)"
+TestSeq1,VVC (VTM-24.0 LDB),22,5773.1800,37.9792,nan,nan,nan,0.125286,TA reference,
+TestSeq1,VVC (VTM-24.0 LDB),27,1013.0167,35.7422,nan,nan,nan,0.021984,TA reference,
+TestSeq1,VVC (VTM-24.0 LDB),32,443.4633,33.3904,nan,nan,nan,0.009624,TA reference,
+TestSeq1,VVC (VTM-24.0 LDB),37,231.2067,30.7071,34.9408,39.1182,31.9228,0.005018,ours,"3350 s (CPU, 1 thread)"
+TestSeq1,DCVC-UF (LD),18,346.1069,29.6456,35.3834,40.6013,31.7323,0.007511,ours,enc 3.04 / dec 2.89 ms per call (GPU)
+TestSeq1,DCVC-UF (LD),30,742.0262,31.7254,35.9680,41.4497,33.4712,0.016103,ours,enc 3.11 / dec 3.00 ms per call (GPU)
+TestSeq1,DCVC-UF (LD),42,1726.5715,33.4608,36.5061,42.1321,34.9254,0.037469,ours,enc 3.11 / dec 3.30 ms per call (GPU)
+TestSeq1,DCVC-UF (LD),63,7397.8214,35.4586,37.1156,42.7491,36.5770,0.160543,ours,enc 3.26 / dec 3.70 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-S),24,458.8186,29.9117,35.9644,41.6191,32.1317,0.009957,ours,enc 12.21 / dec 17.08 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-S),33,857.9174,31.2678,36.4371,42.2237,33.2834,0.018618,ours,enc 12.21 / dec 17.07 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-S),45,1885.7318,32.8142,36.9341,42.8737,34.5866,0.040923,ours,enc 12.21 / dec 17.69 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-S),63,4780.8461,34.2571,37.3722,43.4581,35.7966,0.103751,ours,enc 12.22 / dec 19.59 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-L),21,323.5277,29.9086,35.8893,41.4218,32.0953,0.007021,ours,enc 21.02 / dec 26.33 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-L),30,580.6080,31.3157,36.3740,42.1080,33.2970,0.012600,ours,enc 21.03 / dec 26.43 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-L),42,1271.2090,32.8633,36.9033,42.7929,34.6095,0.027587,ours,enc 21.03 / dec 28.65 ms per call (GPU)
+TestSeq1,DCVC-UF (HT-L),63,4125.4502,34.5548,37.4484,43.5104,36.0360,0.089528,ours,enc 21.05 / dec 28.76 ms per call (GPU)
+TestSeq2,HEVC (HM-18.0 LDB),22,43439.5067,36.8678,nan,nan,nan,0.942698,TA reference,
+TestSeq2,HEVC (HM-18.0 LDB),27,15354.8367,32.0306,nan,nan,nan,0.333221,TA reference,
+TestSeq2,HEVC (HM-18.0 LDB),32,6340.1400,28.5799,nan,nan,nan,0.137590,TA reference,
+TestSeq2,HEVC (HM-18.0 LDB),37,2518.5633,25.6630,36.7112,39.0290,27.1808,0.054656,ours,"2300 s (CPU, 1 thread)"
+TestSeq2,VVC (VTM-24.0 LDB),22,39010.1733,37.1003,nan,nan,nan,0.846575,TA reference,
+TestSeq2,VVC (VTM-24.0 LDB),27,13768.3867,32.3013,nan,nan,nan,0.298793,TA reference,
+TestSeq2,VVC (VTM-24.0 LDB),32,5659.9000,28.8200,nan,nan,nan,0.122828,TA reference,
+TestSeq2,VVC (VTM-24.0 LDB),37,2302.2533,25.9134,36.6196,39.1992,27.4014,0.049962,ours,"11284 s (CPU, 1 thread)"
+TestSeq2,DCVC-UF (LD),27,2012.4058,25.4382,37.9349,40.0451,28.8261,0.043672,ours,enc 3.06 / dec 3.19 ms per call (GPU)
+TestSeq2,DCVC-UF (LD),36,4115.5430,27.2266,38.5982,40.4125,30.2963,0.089313,ours,enc 3.04 / dec 3.59 ms per call (GPU)
+TestSeq2,DCVC-UF (LD),48,9120.6605,29.2598,39.3648,40.9230,31.9808,0.197931,ours,enc 3.30 / dec 4.02 ms per call (GPU)
+TestSeq2,DCVC-UF (LD),63,19950.1978,30.8767,39.9294,41.2965,33.3108,0.432947,ours,enc 4.03 / dec 4.72 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-S),39,3086.8070,25.6618,38.9212,40.8672,29.2199,0.066988,ours,enc 12.21 / dec 18.04 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-S),45,4359.8592,26.2219,39.2430,41.0378,29.7015,0.094615,ours,enc 12.21 / dec 19.27 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-S),51,5868.6566,26.6320,39.4783,41.1535,30.0530,0.127358,ours,enc 12.21 / dec 19.77 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-S),63,9070.2029,27.0551,39.7211,41.2597,30.4140,0.196836,ours,enc 12.22 / dec 22.55 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-L),36,2389.8931,25.5268,38.9679,40.8449,29.1217,0.051864,ours,enc 21.04 / dec 27.93 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-L),42,3456.0000,26.1411,39.2884,41.0324,29.6459,0.075000,ours,enc 21.05 / dec 29.01 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-L),48,4753.8893,26.6065,39.5518,41.1684,30.0449,0.103166,ours,enc 21.04 / dec 29.62 ms per call (GPU)
+TestSeq2,DCVC-UF (HT-L),63,8322.3245,27.1744,39.8945,41.3251,30.5332,0.180606,ours,enc 21.05 / dec 31.65 ms per call (GPU)
+TestSeq3,HEVC (HM-18.0 LDB),22,2000.4720,42.5039,nan,nan,nan,0.036178,TA reference,
+TestSeq3,HEVC (HM-18.0 LDB),27,786.6800,40.2082,nan,nan,nan,0.014227,TA reference,
+TestSeq3,HEVC (HM-18.0 LDB),32,410.6360,37.6367,nan,nan,nan,0.007426,TA reference,
+TestSeq3,HEVC (HM-18.0 LDB),37,227.2760,34.7736,41.1440,42.2367,36.0945,0.004110,ours,"1590 s (CPU, 1 thread)"
+TestSeq3,VVC (VTM-24.0 LDB),22,1609.7920,42.7887,nan,nan,nan,0.029112,TA reference,
+TestSeq3,VVC (VTM-24.0 LDB),27,663.4400,40.7146,nan,nan,nan,0.011998,TA reference,
+TestSeq3,VVC (VTM-24.0 LDB),32,345.1560,38.3378,nan,nan,nan,0.006242,TA reference,
+TestSeq3,VVC (VTM-24.0 LDB),37,193.6240,35.6053,41.6034,42.6999,36.8852,0.003502,ours,"2747 s (CPU, 1 thread)"
+TestSeq3,DCVC-UF (LD),12,124.5266,34.4542,43.3002,44.9328,36.8698,0.002252,ours,enc 2.93 / dec 2.92 ms per call (GPU)
+TestSeq3,DCVC-UF (LD),24,223.7829,37.1363,44.6000,46.3345,39.2191,0.004047,ours,enc 2.95 / dec 2.88 ms per call (GPU)
+TestSeq3,DCVC-UF (LD),39,472.7808,39.7784,45.9019,47.7372,41.5387,0.008550,ours,enc 3.19 / dec 2.97 ms per call (GPU)
+TestSeq3,DCVC-UF (LD),63,1759.4081,42.6867,47.6040,49.3626,44.1359,0.031818,ours,enc 3.21 / dec 3.33 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-S),12,81.4510,34.2554,43.4658,45.1584,36.7696,0.001473,ours,enc 12.21 / dec 17.07 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-S),24,150.6816,37.1996,45.1367,46.7862,39.3900,0.002725,ours,enc 12.21 / dec 17.07 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-S),39,307.9987,39.9744,46.7386,48.3894,41.8718,0.005570,ours,enc 12.21 / dec 17.07 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-S),63,1031.1598,42.7264,48.2424,49.9685,44.3211,0.018648,ours,enc 12.21 / dec 17.10 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-L),12,79.1839,34.4501,43.7396,45.2675,36.9635,0.001432,ours,enc 21.04 / dec 25.80 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-L),24,143.6037,37.3204,45.2978,46.9444,39.5206,0.002597,ours,enc 21.04 / dec 25.88 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-L),39,293.5112,40.1012,46.8168,48.4750,41.9874,0.005308,ours,enc 21.02 / dec 26.13 ms per call (GPU)
+TestSeq3,DCVC-UF (HT-L),63,991.4020,42.8267,48.2845,50.0164,44.4076,0.017929,ours,enc 21.03 / dec 26.66 ms per call (GPU)

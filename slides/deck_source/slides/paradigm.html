@@ -1,0 +1,23 @@
+<section id="paradigm">
+<div class="head"><p class="eyebrow">PART I · KEY IDEA</p><h2>Code a chunk, not a frame</h2></div>
+<div class="split">
+<div class="figbox" style="width:520px"><img src="/_blob/fbc796e1b22afc9080f5d756a91da04c" alt="Figure 2 of the paper: (a) hierarchical-B coding of 8 frames with motion coding between frame pairs; (b) parallel chunk coding of 8 frames with temporal context propagated across chunks" style="width:480px; height:580px; object-fit:contain"></div>
+<div class="col">
+<h3>Hierarchical-B, frame by frame</h3>
+<p>8 frames are coded one after another in a fixed order, and every reference frame needs its own motion vectors.</p>
+<h3>Chunk coding in DCVC-UF</h3>
+<ul class="bul">
+<li>N frames → one compact latent → all N frames decoded at once</li>
+<li>No motion vectors: temporal correlation is learned implicitly</li>
+<li>A feature context flows from chunk to chunk, so memory spans many chunks</li>
+</ul>
+<div style="display:flex; flex-direction:column; gap:12px; align-items:flex-start">
+<p class="pill">HT models: N = 8 frames per chunk (up to 7-frame delay)</p>
+<p class="pill neutral">LD model: N = 1 frame per chunk (low delay)</p>
+</div>
+</div>
+</div>
+<p class="foot">DCVC-UF · Part I · Figure 2 of the paper</p>
+<p class="pg"></p>
+<aside>About 35 seconds. This is the core idea. Hierarchical-B, on top, codes eight frames one by one in a fixed order, with motion coding for every reference. DCVC-UF codes a whole chunk at once: N frames become one compact latent, and all N frames are decoded in parallel, with no motion vectors. A feature context is passed from chunk to chunk. The high-throughput models use eight frames per chunk, up to seven frames of delay; the low-delay model uses one.</aside>
+</section>

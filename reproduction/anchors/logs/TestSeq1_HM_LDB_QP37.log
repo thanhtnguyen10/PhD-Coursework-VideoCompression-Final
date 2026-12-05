@@ -1,0 +1,217 @@
+******************************************************************
+** WARNING: --SEIDecodedPictureHash is now disabled by default. **
+**          Automatic verification of decoded pictures by a     **
+**          decoder requires this option to be enabled.         **
+******************************************************************
+
+HM software: Encoder Version [18.0] (including RExt)[Linux][GCC 13.4.0][64 bit] 
+
+
+Input          File                    : /train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/ta_materials/Test Sequences/TestSeq1.yuv
+Bitstream      File                    : /train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/project/anchors/bitstreams/TestSeq1_HM_LDB_QP37.bin
+Reconstruction File                    : 
+Real     Format                        : 1280x720 50Hz
+Internal Format                        : 1280x720 50Hz
+Sequence PSNR output                   : Linear average only
+Sequence MSE output                    : Disabled
+Frame MSE output                       : Disabled
+MS-SSIM output                         : Disabled
+xPSNR calculation                      : Disabled
+Cabac-zero-word-padding                : Enabled
+Frame/Field                            : Frame based coding
+Frame index                            : 0 - 119 (120 frames)
+Profile                                : main10
+CU size / depth / total-depth          : 64 / 4 / 4
+RQT trans. size (min / max)            : 4 / 32
+Max RQT depth inter                    : 3
+Max RQT depth intra                    : 3
+Min PCM size                           : 8
+Motion search range                    : 64
+Intra period                           : -1
+Decoding refresh type                  : 0
+QP                                     : 37
+Max dQP signaling depth                : 0
+Cb QP Offset                           : 0
+Cr QP Offset                           : 0
+QP adaptation                          : 0 (range=0)
+GOP size                               : 8
+Input bit depth                        : (Y:8, C:8)
+MSB-extended bit depth                 : (Y:8, C:8)
+Internal bit depth                     : (Y:10, C:10)
+PCM sample bit depth                   : (Y:8, C:8)
+Intra reference smoothing              : Enabled
+diff_cu_chroma_qp_offset_depth         : -1
+extended_precision_processing_flag     : Disabled
+implicit_rdpcm_enabled_flag            : Disabled
+explicit_rdpcm_enabled_flag            : Disabled
+transform_skip_rotation_enabled_flag   : Disabled
+transform_skip_context_enabled_flag    : Disabled
+cross_component_prediction_enabled_flag: Disabled
+high_precision_offsets_enabled_flag    : Disabled
+persistent_rice_adaptation_enabled_flag: Disabled
+cabac_bypass_alignment_enabled_flag    : Disabled
+log2_sao_offset_scale_luma             : 0
+log2_sao_offset_scale_chroma           : 0
+Cost function:                         : Lossy coding (default)
+RateControl                            : 0
+WPMethod                               : 0
+Max Num Merge Candidates               : 5
+
+TOOL CFG: IBD:1 HAD:1 RDQ:1 RDQTS:1 RDpenalty:0 LQP:0 SQP:0 ASR:0 MinSearchWindow:8 RestrictMESampling:0 FEN:1 ECU:0 FDM:1 CFM:0 ESD:0 RQT:1 TransformSkip:1 TransformSkipFast:1 TransformSkipLog2MaxSize:2 Slice: M=0 SliceSegment: M=0 CIP:0 SAO:1 PCM:0 TransQuantBypassEnabled:0 WPP:0 WPB:0 PME:2  WaveFrontSynchro:0 WaveFrontSubstreams:1 ScalingList:0 TMVPMode:1 AQpS:0 SignBitHidingFlag:1 RecalQP:0
+
+Non-environment-variable-controlled macros set as follows: 
+
+                                RExt__DECODER_DEBUG_BIT_STATISTICS =   0
+                                      RExt__HIGH_BIT_DEPTH_SUPPORT =   0
+                            RExt__HIGH_PRECISION_FORWARD_TRANSFORM =   0
+                                        O0043_BEST_EFFORT_DECODING =   0
+                                         ME_ENABLE_ROUNDING_OF_MVS =   1
+
+                   Input ChromaFormatIDC =   4:2:0
+       Output (internal) ChromaFormatIDC =   4:2:0
+
+POC    0 TId: 0 ( I-SLICE, nQP 36 QP 36 )     418848 bits [Y 29.9795 dB    U 34.5113 dB    V 37.8252 dB] [ET     7 ] [L0 ] [L1 ]
+POC    1 TId: 0 ( B-SLICE, nQP 45 QP 45 )        280 bits [Y 29.7294 dB    U 34.4034 dB    V 37.8219 dB] [ET     6 ] [L0 0 ] [L1 0 ]
+POC    2 TId: 0 ( B-SLICE, nQP 44 QP 44 )        440 bits [Y 29.7061 dB    U 34.3855 dB    V 37.8266 dB] [ET     9 ] [L0 1 0 ] [L1 1 0 ]
+POC    3 TId: 0 ( B-SLICE, nQP 45 QP 45 )        304 bits [Y 29.7329 dB    U 34.3988 dB    V 37.8207 dB] [ET    10 ] [L0 2 1 0 ] [L1 2 1 0 ]
+POC    4 TId: 0 ( B-SLICE, nQP 44 QP 44 )        416 bits [Y 29.6703 dB    U 34.4225 dB    V 37.8290 dB] [ET    13 ] [L0 3 2 1 0 ] [L1 3 2 1 0 ]
+POC    5 TId: 0 ( B-SLICE, nQP 45 QP 45 )        384 bits [Y 29.6345 dB    U 34.4223 dB    V 37.8429 dB] [ET    13 ] [L0 4 3 2 0 ] [L1 4 3 2 0 ]
+POC    6 TId: 0 ( B-SLICE, nQP 44 QP 44 )        464 bits [Y 29.7551 dB    U 34.3961 dB    V 37.8310 dB] [ET    13 ] [L0 5 4 3 0 ] [L1 5 4 3 0 ]
+POC    7 TId: 0 ( B-SLICE, nQP 45 QP 45 )        248 bits [Y 29.7150 dB    U 34.4152 dB    V 37.8257 dB] [ET    12 ] [L0 6 5 4 0 ] [L1 6 5 4 0 ]
+POC    8 TId: 0 ( B-SLICE, nQP 38 QP 38 )       1416 bits [Y 29.8017 dB    U 34.4425 dB    V 37.8772 dB] [ET    13 ] [L0 7 6 5 0 ] [L1 7 6 5 0 ]
+POC    9 TId: 0 ( B-SLICE, nQP 45 QP 45 )        368 bits [Y 29.7858 dB    U 34.4297 dB    V 37.8884 dB] [ET    12 ] [L0 8 7 6 0 ] [L1 8 7 6 0 ]
+POC   10 TId: 0 ( B-SLICE, nQP 44 QP 44 )        376 bits [Y 29.7624 dB    U 34.4104 dB    V 37.8913 dB] [ET    13 ] [L0 9 8 7 0 ] [L1 9 8 7 0 ]
+POC   11 TId: 0 ( B-SLICE, nQP 45 QP 45 )        416 bits [Y 29.6779 dB    U 34.4403 dB    V 37.8732 dB] [ET    13 ] [L0 10 9 8 0 ] [L1 10 9 8 0 ]
+POC   12 TId: 0 ( B-SLICE, nQP 44 QP 44 )        296 bits [Y 29.7243 dB    U 34.4485 dB    V 37.8933 dB] [ET    13 ] [L0 11 10 8 0 ] [L1 11 10 8 0 ]
+POC   13 TId: 0 ( B-SLICE, nQP 45 QP 45 )        416 bits [Y 29.6459 dB    U 34.4600 dB    V 37.9071 dB] [ET    13 ] [L0 12 11 8 0 ] [L1 12 11 8 0 ]
+POC   14 TId: 0 ( B-SLICE, nQP 44 QP 44 )        640 bits [Y 29.4615 dB    U 34.4424 dB    V 37.9326 dB] [ET    13 ] [L0 13 12 8 0 ] [L1 13 12 8 0 ]
+POC   15 TId: 0 ( B-SLICE, nQP 45 QP 45 )        456 bits [Y 29.5006 dB    U 34.4668 dB    V 37.9113 dB] [ET    14 ] [L0 14 13 8 0 ] [L1 14 13 8 0 ]
+POC   16 TId: 0 ( B-SLICE, nQP 38 QP 38 )       1568 bits [Y 29.7229 dB    U 34.4587 dB    V 37.9111 dB] [ET    14 ] [L0 15 14 8 0 ] [L1 15 14 8 0 ]
+POC   17 TId: 0 ( B-SLICE, nQP 45 QP 45 )        264 bits [Y 29.7703 dB    U 34.4762 dB    V 37.9024 dB] [ET    13 ] [L0 16 15 8 0 ] [L1 16 15 8 0 ]
+POC   18 TId: 0 ( B-SLICE, nQP 44 QP 44 )        288 bits [Y 29.7680 dB    U 34.4459 dB    V 37.8825 dB] [ET    12 ] [L0 17 16 8 0 ] [L1 17 16 8 0 ]
+POC   19 TId: 0 ( B-SLICE, nQP 45 QP 45 )        320 bits [Y 29.7689 dB    U 34.4811 dB    V 37.9199 dB] [ET    12 ] [L0 18 16 8 0 ] [L1 18 16 8 0 ]
+POC   20 TId: 0 ( B-SLICE, nQP 44 QP 44 )        512 bits [Y 29.6492 dB    U 34.4716 dB    V 37.9256 dB] [ET    13 ] [L0 19 16 8 0 ] [L1 19 16 8 0 ]
+POC   21 TId: 0 ( B-SLICE, nQP 45 QP 45 )        256 bits [Y 29.7813 dB    U 34.4573 dB    V 37.9243 dB] [ET    13 ] [L0 20 16 8 0 ] [L1 20 16 8 0 ]
+POC   22 TId: 0 ( B-SLICE, nQP 44 QP 44 )        504 bits [Y 29.7948 dB    U 34.4416 dB    V 37.9038 dB] [ET    13 ] [L0 21 16 8 0 ] [L1 21 16 8 0 ]
+POC   23 TId: 0 ( B-SLICE, nQP 45 QP 45 )        528 bits [Y 29.4894 dB    U 34.4529 dB    V 37.8997 dB] [ET    13 ] [L0 22 16 8 0 ] [L1 22 16 8 0 ]
+POC   24 TId: 0 ( B-SLICE, nQP 38 QP 38 )       4208 bits [Y 29.5205 dB    U 34.4590 dB    V 37.9288 dB] [ET    15 ] [L0 23 16 8 0 ] [L1 23 16 8 0 ]
+POC   25 TId: 0 ( B-SLICE, nQP 45 QP 45 )        296 bits [Y 29.4740 dB    U 34.4625 dB    V 37.9529 dB] [ET    13 ] [L0 24 16 8 0 ] [L1 24 16 8 0 ]
+POC   26 TId: 0 ( B-SLICE, nQP 44 QP 44 )        464 bits [Y 29.4779 dB    U 34.4614 dB    V 37.9569 dB] [ET    13 ] [L0 25 24 16 8 ] [L1 25 24 16 8 ]
+POC   27 TId: 0 ( B-SLICE, nQP 45 QP 45 )        376 bits [Y 29.5339 dB    U 34.4716 dB    V 37.9175 dB] [ET    13 ] [L0 26 24 16 8 ] [L1 26 24 16 8 ]
+POC   28 TId: 0 ( B-SLICE, nQP 44 QP 44 )        784 bits [Y 29.7733 dB    U 34.4872 dB    V 37.8962 dB] [ET    13 ] [L0 27 24 16 8 ] [L1 27 24 16 8 ]
+POC   29 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1008 bits [Y 29.5976 dB    U 34.4536 dB    V 37.8617 dB] [ET    14 ] [L0 28 24 16 8 ] [L1 28 24 16 8 ]
+POC   30 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1080 bits [Y 29.5109 dB    U 34.4943 dB    V 37.8566 dB] [ET    14 ] [L0 29 24 16 8 ] [L1 29 24 16 8 ]
+POC   31 TId: 0 ( B-SLICE, nQP 45 QP 45 )        664 bits [Y 29.4517 dB    U 34.4727 dB    V 37.8444 dB] [ET    14 ] [L0 30 24 16 8 ] [L1 30 24 16 8 ]
+POC   32 TId: 0 ( B-SLICE, nQP 38 QP 38 )       3608 bits [Y 29.7635 dB    U 34.4493 dB    V 37.8333 dB] [ET    15 ] [L0 31 24 16 8 ] [L1 31 24 16 8 ]
+POC   33 TId: 0 ( B-SLICE, nQP 45 QP 45 )        632 bits [Y 29.7628 dB    U 34.4692 dB    V 37.7427 dB] [ET    14 ] [L0 32 24 16 8 ] [L1 32 24 16 8 ]
+POC   34 TId: 0 ( B-SLICE, nQP 44 QP 44 )        752 bits [Y 29.5533 dB    U 34.4583 dB    V 37.8057 dB] [ET    14 ] [L0 33 32 24 16 ] [L1 33 32 24 16 ]
+POC   35 TId: 0 ( B-SLICE, nQP 45 QP 45 )        512 bits [Y 29.8010 dB    U 34.4881 dB    V 37.7723 dB] [ET    14 ] [L0 34 32 24 16 ] [L1 34 32 24 16 ]
+POC   36 TId: 0 ( B-SLICE, nQP 44 QP 44 )        896 bits [Y 29.6528 dB    U 34.4828 dB    V 37.7403 dB] [ET    14 ] [L0 35 32 24 16 ] [L1 35 32 24 16 ]
+POC   37 TId: 0 ( B-SLICE, nQP 45 QP 45 )        672 bits [Y 29.5685 dB    U 34.4573 dB    V 37.7350 dB] [ET    14 ] [L0 36 32 24 16 ] [L1 36 32 24 16 ]
+POC   38 TId: 0 ( B-SLICE, nQP 44 QP 44 )        744 bits [Y 29.7404 dB    U 34.4501 dB    V 37.7233 dB] [ET    14 ] [L0 37 32 24 16 ] [L1 37 32 24 16 ]
+POC   39 TId: 0 ( B-SLICE, nQP 45 QP 45 )        744 bits [Y 29.5859 dB    U 34.4583 dB    V 37.7247 dB] [ET    14 ] [L0 38 32 24 16 ] [L1 38 32 24 16 ]
+POC   40 TId: 0 ( B-SLICE, nQP 38 QP 38 )       4512 bits [Y 29.6260 dB    U 34.4696 dB    V 37.8213 dB] [ET    15 ] [L0 39 32 24 16 ] [L1 39 32 24 16 ]
+POC   41 TId: 0 ( B-SLICE, nQP 45 QP 45 )        488 bits [Y 29.6381 dB    U 34.4433 dB    V 37.8138 dB] [ET    14 ] [L0 40 32 24 16 ] [L1 40 32 24 16 ]
+POC   42 TId: 0 ( B-SLICE, nQP 44 QP 44 )        688 bits [Y 29.6744 dB    U 34.4386 dB    V 37.8158 dB] [ET    14 ] [L0 41 40 32 24 ] [L1 41 40 32 24 ]
+POC   43 TId: 0 ( B-SLICE, nQP 45 QP 45 )        576 bits [Y 29.7094 dB    U 34.4533 dB    V 37.7999 dB] [ET    14 ] [L0 42 40 32 24 ] [L1 42 40 32 24 ]
+POC   44 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1176 bits [Y 29.7441 dB    U 34.4472 dB    V 37.8013 dB] [ET    14 ] [L0 43 40 32 24 ] [L1 43 40 32 24 ]
+POC   45 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1160 bits [Y 29.9597 dB    U 34.5080 dB    V 37.8007 dB] [ET    14 ] [L0 44 40 32 24 ] [L1 44 40 32 24 ]
+POC   46 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1352 bits [Y 29.9594 dB    U 34.5159 dB    V 37.8180 dB] [ET    14 ] [L0 45 40 32 24 ] [L1 45 40 32 24 ]
+POC   47 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1200 bits [Y 29.8880 dB    U 34.4855 dB    V 37.7932 dB] [ET    14 ] [L0 46 40 32 24 ] [L1 46 40 32 24 ]
+POC   48 TId: 0 ( B-SLICE, nQP 38 QP 38 )       6952 bits [Y 29.9819 dB    U 34.5529 dB    V 37.9002 dB] [ET    16 ] [L0 47 40 32 24 ] [L1 47 40 32 24 ]
+POC   49 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1480 bits [Y 29.7894 dB    U 34.5295 dB    V 37.8794 dB] [ET    14 ] [L0 48 40 32 24 ] [L1 48 40 32 24 ]
+POC   50 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2272 bits [Y 29.7979 dB    U 34.5549 dB    V 37.8840 dB] [ET    14 ] [L0 49 48 40 32 ] [L1 49 48 40 32 ]
+POC   51 TId: 0 ( B-SLICE, nQP 45 QP 45 )       2640 bits [Y 29.8535 dB    U 34.5840 dB    V 37.8708 dB] [ET    15 ] [L0 50 48 40 32 ] [L1 50 48 40 32 ]
+POC   52 TId: 0 ( B-SLICE, nQP 44 QP 44 )       3112 bits [Y 29.8228 dB    U 34.5896 dB    V 37.8514 dB] [ET    15 ] [L0 51 48 40 32 ] [L1 51 48 40 32 ]
+POC   53 TId: 0 ( B-SLICE, nQP 45 QP 45 )       2352 bits [Y 29.7304 dB    U 34.5787 dB    V 37.8248 dB] [ET    15 ] [L0 52 48 40 32 ] [L1 52 48 40 32 ]
+POC   54 TId: 0 ( B-SLICE, nQP 44 QP 44 )       3056 bits [Y 29.7995 dB    U 34.5840 dB    V 37.8156 dB] [ET    14 ] [L0 53 48 40 32 ] [L1 53 48 40 32 ]
+POC   55 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1544 bits [Y 29.7015 dB    U 34.5869 dB    V 37.8134 dB] [ET    14 ] [L0 54 48 40 32 ] [L1 54 48 40 32 ]
+POC   56 TId: 0 ( B-SLICE, nQP 38 QP 38 )      12384 bits [Y 30.0439 dB    U 34.6379 dB    V 37.9733 dB] [ET    17 ] [L0 55 48 40 32 ] [L1 55 48 40 32 ]
+POC   57 TId: 0 ( B-SLICE, nQP 45 QP 45 )        576 bits [Y 29.8708 dB    U 34.6270 dB    V 37.9818 dB] [ET    14 ] [L0 56 48 40 32 ] [L1 56 48 40 32 ]
+POC   58 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1192 bits [Y 29.8684 dB    U 34.6309 dB    V 37.9810 dB] [ET    14 ] [L0 57 56 48 40 ] [L1 57 56 48 40 ]
+POC   59 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1144 bits [Y 29.8536 dB    U 34.6347 dB    V 37.9807 dB] [ET    14 ] [L0 58 56 48 40 ] [L1 58 56 48 40 ]
+POC   60 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1672 bits [Y 29.9160 dB    U 34.6652 dB    V 38.0077 dB] [ET    14 ] [L0 59 56 48 40 ] [L1 59 56 48 40 ]
+POC   61 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1320 bits [Y 29.9881 dB    U 34.6903 dB    V 38.0295 dB] [ET    14 ] [L0 60 56 48 40 ] [L1 60 56 48 40 ]
+POC   62 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1800 bits [Y 30.1427 dB    U 34.7020 dB    V 38.0720 dB] [ET    14 ] [L0 61 56 48 40 ] [L1 61 56 48 40 ]
+POC   63 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1152 bits [Y 30.1230 dB    U 34.6892 dB    V 38.0571 dB] [ET    14 ] [L0 62 56 48 40 ] [L1 62 56 48 40 ]
+POC   64 TId: 0 ( B-SLICE, nQP 38 QP 38 )       7504 bits [Y 30.5364 dB    U 34.7307 dB    V 38.1123 dB] [ET    16 ] [L0 63 56 48 40 ] [L1 63 56 48 40 ]
+POC   65 TId: 0 ( B-SLICE, nQP 45 QP 45 )        496 bits [Y 30.4647 dB    U 34.7520 dB    V 38.1088 dB] [ET    14 ] [L0 64 56 48 40 ] [L1 64 56 48 40 ]
+POC   66 TId: 0 ( B-SLICE, nQP 44 QP 44 )        872 bits [Y 30.3876 dB    U 34.7406 dB    V 38.0811 dB] [ET    14 ] [L0 65 64 56 48 ] [L1 65 64 56 48 ]
+POC   67 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1384 bits [Y 30.4563 dB    U 34.7561 dB    V 38.1065 dB] [ET    14 ] [L0 66 64 56 48 ] [L1 66 64 56 48 ]
+POC   68 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2552 bits [Y 30.4970 dB    U 34.7933 dB    V 38.1067 dB] [ET    14 ] [L0 67 64 56 48 ] [L1 67 64 56 48 ]
+POC   69 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1144 bits [Y 30.2503 dB    U 34.7631 dB    V 38.0902 dB] [ET    14 ] [L0 68 64 56 48 ] [L1 68 64 56 48 ]
+POC   70 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2976 bits [Y 30.1598 dB    U 34.7356 dB    V 38.0465 dB] [ET    14 ] [L0 69 64 56 48 ] [L1 69 64 56 48 ]
+POC   71 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1104 bits [Y 30.0378 dB    U 34.7490 dB    V 38.0576 dB] [ET    14 ] [L0 70 64 56 48 ] [L1 70 64 56 48 ]
+POC   72 TId: 0 ( B-SLICE, nQP 38 QP 38 )      12352 bits [Y 30.6007 dB    U 34.8076 dB    V 38.1116 dB] [ET    16 ] [L0 71 64 56 48 ] [L1 71 64 56 48 ]
+POC   73 TId: 0 ( B-SLICE, nQP 45 QP 45 )        640 bits [Y 30.2721 dB    U 34.7805 dB    V 38.0968 dB] [ET    14 ] [L0 72 64 56 48 ] [L1 72 64 56 48 ]
+POC   74 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1456 bits [Y 30.2647 dB    U 34.8027 dB    V 38.1198 dB] [ET    14 ] [L0 73 72 64 56 ] [L1 73 72 64 56 ]
+POC   75 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1360 bits [Y 30.2295 dB    U 34.8084 dB    V 38.1125 dB] [ET    14 ] [L0 74 72 64 56 ] [L1 74 72 64 56 ]
+POC   76 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1856 bits [Y 30.2974 dB    U 34.8230 dB    V 38.1392 dB] [ET    14 ] [L0 75 72 64 56 ] [L1 75 72 64 56 ]
+POC   77 TId: 0 ( B-SLICE, nQP 45 QP 45 )        888 bits [Y 30.2373 dB    U 34.7776 dB    V 38.1310 dB] [ET    14 ] [L0 76 72 64 56 ] [L1 76 72 64 56 ]
+POC   78 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2120 bits [Y 30.3359 dB    U 34.7947 dB    V 38.0979 dB] [ET    15 ] [L0 77 72 64 56 ] [L1 77 72 64 56 ]
+POC   79 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1296 bits [Y 30.1771 dB    U 34.8207 dB    V 38.1324 dB] [ET    15 ] [L0 78 72 64 56 ] [L1 78 72 64 56 ]
+POC   80 TId: 0 ( B-SLICE, nQP 38 QP 38 )       9992 bits [Y 30.3567 dB    U 34.8563 dB    V 38.2841 dB] [ET    18 ] [L0 79 72 64 56 ] [L1 79 72 64 56 ]
+POC   81 TId: 0 ( B-SLICE, nQP 45 QP 45 )        552 bits [Y 30.2622 dB    U 34.8430 dB    V 38.2948 dB] [ET    14 ] [L0 80 72 64 56 ] [L1 80 72 64 56 ]
+POC   82 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1008 bits [Y 30.1656 dB    U 34.8236 dB    V 38.3064 dB] [ET    14 ] [L0 81 80 72 64 ] [L1 81 80 72 64 ]
+POC   83 TId: 0 ( B-SLICE, nQP 45 QP 45 )        912 bits [Y 30.0531 dB    U 34.8017 dB    V 38.2811 dB] [ET    16 ] [L0 82 80 72 64 ] [L1 82 80 72 64 ]
+POC   84 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1184 bits [Y 30.0063 dB    U 34.8118 dB    V 38.2818 dB] [ET    14 ] [L0 83 80 72 64 ] [L1 83 80 72 64 ]
+POC   85 TId: 0 ( B-SLICE, nQP 45 QP 45 )        896 bits [Y 29.8799 dB    U 34.8133 dB    V 38.2792 dB] [ET    14 ] [L0 84 80 72 64 ] [L1 84 80 72 64 ]
+POC   86 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1872 bits [Y 29.8386 dB    U 34.7855 dB    V 38.2757 dB] [ET    15 ] [L0 85 80 72 64 ] [L1 85 80 72 64 ]
+POC   87 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1704 bits [Y 29.9163 dB    U 34.8322 dB    V 38.2418 dB] [ET    14 ] [L0 86 80 72 64 ] [L1 86 80 72 64 ]
+POC   88 TId: 0 ( B-SLICE, nQP 38 QP 38 )      10528 bits [Y 30.4256 dB    U 34.8888 dB    V 38.3096 dB] [ET    17 ] [L0 87 80 72 64 ] [L1 87 80 72 64 ]
+POC   89 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1224 bits [Y 30.3438 dB    U 34.8606 dB    V 38.2585 dB] [ET    14 ] [L0 88 80 72 64 ] [L1 88 80 72 64 ]
+POC   90 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1552 bits [Y 30.1759 dB    U 34.8399 dB    V 38.2096 dB] [ET    14 ] [L0 89 88 80 72 ] [L1 89 88 80 72 ]
+POC   91 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1208 bits [Y 30.1173 dB    U 34.8190 dB    V 38.1835 dB] [ET    14 ] [L0 90 88 80 72 ] [L1 90 88 80 72 ]
+POC   92 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1528 bits [Y 30.1280 dB    U 34.8151 dB    V 38.1889 dB] [ET    13 ] [L0 91 88 80 72 ] [L1 91 88 80 72 ]
+POC   93 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1416 bits [Y 30.1611 dB    U 34.8285 dB    V 38.1850 dB] [ET    14 ] [L0 92 88 80 72 ] [L1 92 88 80 72 ]
+POC   94 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2208 bits [Y 30.3185 dB    U 34.8835 dB    V 38.2337 dB] [ET    15 ] [L0 93 88 80 72 ] [L1 93 88 80 72 ]
+POC   95 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1504 bits [Y 30.0677 dB    U 34.8628 dB    V 38.2026 dB] [ET    14 ] [L0 94 88 80 72 ] [L1 94 88 80 72 ]
+POC   96 TId: 0 ( B-SLICE, nQP 38 QP 38 )      11344 bits [Y 30.3826 dB    U 34.8653 dB    V 38.2760 dB] [ET    16 ] [L0 95 88 80 72 ] [L1 95 88 80 72 ]
+POC   97 TId: 0 ( B-SLICE, nQP 45 QP 45 )        800 bits [Y 30.2238 dB    U 34.8692 dB    V 38.2550 dB] [ET    14 ] [L0 96 88 80 72 ] [L1 96 88 80 72 ]
+POC   98 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1856 bits [Y 30.2115 dB    U 34.8489 dB    V 38.2829 dB] [ET    14 ] [L0 97 96 88 80 ] [L1 97 96 88 80 ]
+POC   99 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1352 bits [Y 29.9738 dB    U 34.8404 dB    V 38.2626 dB] [ET    14 ] [L0 98 96 88 80 ] [L1 98 96 88 80 ]
+POC  100 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2288 bits [Y 29.7067 dB    U 34.8377 dB    V 38.2292 dB] [ET    14 ] [L0 99 96 88 80 ] [L1 99 96 88 80 ]
+POC  101 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1024 bits [Y 29.6372 dB    U 34.8423 dB    V 38.2249 dB] [ET    14 ] [L0 100 96 88 80 ] [L1 100 96 88 80 ]
+POC  102 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2416 bits [Y 29.7296 dB    U 34.8439 dB    V 38.2269 dB] [ET    14 ] [L0 101 96 88 80 ] [L1 101 96 88 80 ]
+POC  103 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1480 bits [Y 29.6481 dB    U 34.8340 dB    V 38.2397 dB] [ET    14 ] [L0 102 96 88 80 ] [L1 102 96 88 80 ]
+POC  104 TId: 0 ( B-SLICE, nQP 38 QP 38 )      16784 bits [Y 30.2065 dB    U 34.8732 dB    V 38.2459 dB] [ET    17 ] [L0 103 96 88 80 ] [L1 103 96 88 80 ]
+POC  105 TId: 0 ( B-SLICE, nQP 45 QP 45 )        624 bits [Y 29.9731 dB    U 34.8604 dB    V 38.2274 dB] [ET    13 ] [L0 104 96 88 80 ] [L1 104 96 88 80 ]
+POC  106 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1472 bits [Y 29.9353 dB    U 34.8467 dB    V 38.2087 dB] [ET    13 ] [L0 105 104 96 88 ] [L1 105 104 96 88 ]
+POC  107 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1432 bits [Y 30.0356 dB    U 34.8785 dB    V 38.2468 dB] [ET    14 ] [L0 106 104 96 88 ] [L1 106 104 96 88 ]
+POC  108 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2448 bits [Y 30.0693 dB    U 34.9012 dB    V 38.2350 dB] [ET    14 ] [L0 107 104 96 88 ] [L1 107 104 96 88 ]
+POC  109 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1840 bits [Y 29.9739 dB    U 34.9024 dB    V 38.2211 dB] [ET    14 ] [L0 108 104 96 88 ] [L1 108 104 96 88 ]
+POC  110 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2584 bits [Y 30.1659 dB    U 34.9244 dB    V 38.2511 dB] [ET    14 ] [L0 109 104 96 88 ] [L1 109 104 96 88 ]
+POC  111 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1688 bits [Y 29.9848 dB    U 34.9035 dB    V 38.2444 dB] [ET    14 ] [L0 110 104 96 88 ] [L1 110 104 96 88 ]
+POC  112 TId: 0 ( B-SLICE, nQP 38 QP 38 )      15280 bits [Y 30.3992 dB    U 34.9007 dB    V 38.2354 dB] [ET    17 ] [L0 111 104 96 88 ] [L1 111 104 96 88 ]
+POC  113 TId: 0 ( B-SLICE, nQP 45 QP 45 )        872 bits [Y 30.2382 dB    U 34.9130 dB    V 38.2416 dB] [ET    14 ] [L0 112 104 96 88 ] [L1 112 104 96 88 ]
+POC  114 TId: 0 ( B-SLICE, nQP 44 QP 44 )       1856 bits [Y 30.0162 dB    U 34.8858 dB    V 38.2068 dB] [ET    14 ] [L0 113 112 104 96 ] [L1 113 112 104 96 ]
+POC  115 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1376 bits [Y 30.0167 dB    U 34.8906 dB    V 38.2149 dB] [ET    17 ] [L0 114 112 104 96 ] [L1 114 112 104 96 ]
+POC  116 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2632 bits [Y 30.2157 dB    U 34.8839 dB    V 38.2468 dB] [ET    14 ] [L0 115 112 104 96 ] [L1 115 112 104 96 ]
+POC  117 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1680 bits [Y 30.2952 dB    U 34.9518 dB    V 38.2528 dB] [ET    15 ] [L0 116 112 104 96 ] [L1 116 112 104 96 ]
+POC  118 TId: 0 ( B-SLICE, nQP 44 QP 44 )       2408 bits [Y 30.3689 dB    U 34.9416 dB    V 38.2570 dB] [ET    14 ] [L0 117 112 104 96 ] [L1 117 112 104 96 ]
+POC  119 TId: 0 ( B-SLICE, nQP 45 QP 45 )       1464 bits [Y 30.2023 dB    U 34.9222 dB    V 38.2426 dB] [ET    14 ] [L0 118 112 104 96 ] [L1 118 112 104 96 ]
+
+
+SUMMARY --------------------------------------------------------
+	Total Frames |   Bitrate     Y-PSNR    U-PSNR    V-PSNR    YUV-PSNR  
+	      120    a     275.6400   29.9359   34.6552   38.0266   31.1840  
+
+
+I Slices--------------------------------------------------------
+	Total Frames |   Bitrate     Y-PSNR    U-PSNR    V-PSNR    YUV-PSNR  
+	        1    i   20942.4000   29.9795   34.5113   37.8252   31.2131  
+
+
+P Slices--------------------------------------------------------
+	Total Frames |   Bitrate     Y-PSNR    U-PSNR    V-PSNR    YUV-PSNR  
+	        0    p         -nan      -nan      -nan      -nan      -nan  
+
+
+B Slices--------------------------------------------------------
+	Total Frames |   Bitrate     Y-PSNR    U-PSNR    V-PSNR    YUV-PSNR  
+	      119    b     101.9697   29.9355   34.6564   38.0283   31.1837  
+
+RVM: 0.000
+Bytes written to file: 82692 (275.640 kbps)
+
+ Total Time:     1706.416 sec.

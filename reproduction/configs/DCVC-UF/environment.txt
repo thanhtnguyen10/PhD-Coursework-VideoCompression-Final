@@ -1,0 +1,54 @@
+# conda env dcvc_uf used for the DCVC-UF results
+# python: Python 3.12.16
+# nvcc (extension build): Build cuda_13.2.r13.2/compiler.37953736_0
+# GPU: NVIDIA GeForce RTX 3090, driver 580.178.04 (CUDA 13.0)
+# host compiler: gcc-13 (Ubuntu 13.4.0-10ubuntu1) 13.4.0
+# pip freeze:
+bd-metric==0.9.0
+bjontegaard==1.3.0
+cmake==4.5.1
+contourpy==1.4.0
+cycler==0.12.1
+filelock==4.2.4
+fonttools==4.69.1
+fsspec==2026.9.0
+inference_extensions_cuda @ file:///train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/DCVC/src/layers/extensions/inference
+Jinja2==3.1.6
+kiwisolver==1.5.1
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+MLCodec_extensions_cpp @ file:///train-data-5-hdd/thanhtnguyen1/VideoCompression_Final/DCVC/src/cpp
+mpmath==1.3.0
+networkx==3.7
+ninja==1.13.2
+numpy==2.5.5
+nvidia-cublas==13.0.0.19
+nvidia-cuda-cupti==13.0.48
+nvidia-cuda-nvrtc==13.0.48
+nvidia-cuda-runtime==13.0.48
+nvidia-cudnn-cu13==9.13.0.50
+nvidia-cufft==12.0.0.15
+nvidia-cufile==1.15.0.42
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.3.29
+nvidia-cusparse==12.6.2.49
+nvidia-cusparselt-cu13==0.8.0
+nvidia-nccl-cu13==2.27.7
+nvidia-nvjitlink==13.0.39
+nvidia-nvshmem-cu13==3.3.24
+nvidia-nvtx==13.0.39
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pillow==13.0.0
+psutil==7.2.2
+pybind11==3.1.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.18.1
+setuptools==84.2.1
+sympy==1.14.0
+torch==2.9.1+cu130
+tqdm==4.70.1
+triton==3.5.1
+typing_extensions==4.16.0
+tzdata==2026.6
+wheel==0.48.0

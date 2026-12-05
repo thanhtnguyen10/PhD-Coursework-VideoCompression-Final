@@ -1,0 +1,21 @@
+<section id="innov-entropy" class="alt">
+<div class="head"><p class="eyebrow">PART I · CONTRIBUTION 3</p><h2>Streamlined entropy model: one bit-stream pass</h2></div>
+<div class="split">
+<div class="col">
+<p>Parsing the bit-stream needs only the scales σ. The means μ only shift the decoded value (value = residual + μ), so they can wait.</p>
+<ul class="bul">
+<li>One network pass predicts σ for all 4 quadtree partitions, from the hyper-prior and the temporal prior</li>
+<li>One arithmetic-decoding call reads the whole latent</li>
+<li>Means μ⁰…μ³ are still refined in 4 steps, but on the GPU only, with no CPU↔GPU round trips</li>
+</ul>
+<div class="cards">
+<div class="card hot"><p class="stat" style="font-size:40px">343 → 453 fps</p><p class="meta">decoding speed, 1080p on an RTX 4090</p></div>
+<div class="card"><p class="stat" style="font-size:40px; color:var(--ink)">−25.3% → −23.4%</p><p class="meta">BD-rate: a small compression cost</p></div>
+</div>
+</div>
+<div class="figbox" style="width:540px"><img src="/_blob/bf72f5a2d7cec039d7f682ae2946cc5f" alt="Figure 4 of the paper: (a) spatial-channel partition of the latent into 4 groups; (b) previous 4-step decoding that alternates parameter estimation and arithmetic decoding; (c) proposed single-step bit-stream decoding" style="width:500px; height:580px; object-fit:contain"></div>
+</div>
+<p class="foot">DCVC-UF · Part I · Figure 4 of the paper</p>
+<p class="pg"></p>
+<aside>About 35 seconds. Contribution three targets decoding overhead. Before, the latent was decoded in four partitions, each needing a GPU pass and a CPU arithmetic-decoding call. The key observation: parsing needs only the scales; the means just shift the decoded value. So DCVC-UF predicts all scales in one pass, decodes the whole bit-stream in one call, and refines the means on the GPU afterwards. Decoding goes from 343 to 453 frames per second for a small BD-rate cost.</aside>
+</section>

@@ -1,0 +1,19 @@
+<section id="config" class="alt">
+<div class="head"><p class="eyebrow">PART II · CODING CONFIGURATION</p><h2>Configuration: modified parameters only</h2></div>
+<table class="tbl">
+<tr><th style="width:25%">Parameter</th><th style="width:24%">HEVC: HM-18.0</th><th style="width:24%">VVC: VTM-24.0</th><th>DCVC-UF</th></tr>
+<tr class="band"><td>Base configuration</td><td>encoder_lowdelay_main10.cfg</td><td>encoder_lowdelay_vtm.cfg</td><td>official test_video.py</td></tr>
+<tr><td>InputFile</td><td>TestSeq1/2/3.yuv</td><td>TestSeq1/2/3.yuv</td><td>same YUV files</td></tr>
+<tr><td>SourceWidth × SourceHeight</td><td>1280 × 720</td><td>1280 × 720</td><td>1280 × 720</td></tr>
+<tr><td>InputBitDepth, InputChromaFormat</td><td>8, 420</td><td>8, 420</td><td>8-bit 4:2:0</td></tr>
+<tr><td>FrameRate</td><td>50, 50, 60</td><td>50, 50, 60</td><td>50, 50, 60 (for kbps)</td></tr>
+<tr><td>FramesToBeEncoded</td><td>120</td><td>120</td><td>120</td></tr>
+<tr><td>Level</td><td>4</td><td>4.1</td><td>–</td></tr>
+<tr class="hi"><td>QP</td><td>22, 27, 32 (TA) · 37 (ours)</td><td>22, 27, 32 (TA) · 37 (ours)</td><td>quality index 0–63, e.g. LD: 18/30/42/63, 27/36/48/63, 12/24/39/63</td></tr>
+<tr><td>Other options</td><td>–</td><td>–</td><td>skip_thres 0.15, reset_interval 128, intra period −1</td></tr>
+</table>
+<p class="small">Unchanged from the official LDB files: GOP 8, IntraPeriod −1, InternalBitDepth 10, TZ search with range 64.</p>
+<p class="foot">DCVC-UF · Part II · Experimental evaluation</p>
+<p class="pg"></p>
+<aside>About 15 seconds. As in the TA example, only the parameters we set: resolution, bit depth, frame rate, frame count and QP. DCVC-UF’s rate is a quality index from 0 to 63, chosen per sequence to cover the anchors’ range.</aside>
+</section>

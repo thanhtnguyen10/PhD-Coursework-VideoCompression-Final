@@ -1,0 +1,13 @@
+<section id="motivation">
+<div class="head"><p class="eyebrow">PART I · MOTIVATION</p><h2>Neural codecs compress well, but run slowly</h2></div>
+<p class="lead">DCVC-FM already saves 21% bitrate over VTM, yet it encodes 1080p at only 3.7 fps on an RTX 4090. The paper names three structural bottlenecks:</p>
+<div class="cards">
+<div class="card"><h3>Frame-by-frame coding</h3><p class="txt">Each frame waits for its reference. Motion estimation, coding and compensation for every frame pair add sequential work.</p></div>
+<div class="card"><h3>Multi-step entropy decoding</h3><p class="txt">Quadtree entropy models decode the latent in 4 steps, each switching between GPU inference and CPU arithmetic decoding.</p></div>
+<div class="card"><h3>Short temporal memory</h3><p class="txt">Every frame has its own latent, so training is limited to 7–32 frames and long-term correlation is under-used.</p></div>
+</div>
+<p class="goal">Goal: a better rate–distortion–complexity trade-off, VTM-class compression at hundreds of fps.</p>
+<p class="foot">DCVC-UF · Part I · Paper introduction</p>
+<p class="pg"></p>
+<aside>About 35 seconds. Neural codecs such as DCVC-FM already save about 21 percent over VTM, but they are slow: 3.7 frames per second at 1080p on an RTX 4090. The paper blames three things: frame-by-frame coding with motion estimation for every frame pair; a four-step entropy decoder that keeps switching between GPU and CPU; and per-frame latents, which make training on long sequences too expensive to learn long-term correlation. DCVC-UF targets the rate–distortion–complexity trade-off.</aside>
+</section>
