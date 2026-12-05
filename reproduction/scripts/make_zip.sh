@@ -10,6 +10,6 @@ OUT=${OUT:-$(dirname "$ROOT")/${GID}_final.zip}
 cd "$ROOT"
 rm -f -- "$OUT"
 zip -r -X -q "$OUT" README.md scripts configs results anchors/logs anchors/bitstreams \
-    -x '*/__pycache__/*' '*.pyc' 'results/dcvc_uf/sweep/bitstreams/*' 'results/dcvc_uf/ablation_*/bitstreams/*'
+    -x '*/__pycache__/*' '*.pyc' 'results/dcvc_uf/sweep/bitstreams/*' 'results/dcvc_uf/ablation_*/bitstreams/*' 'scripts/bd_extended.py'
 unzip -l "$OUT" | tail -n 1
 echo "wrote $OUT"
